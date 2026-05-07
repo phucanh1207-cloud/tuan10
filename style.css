@@ -1,0 +1,74 @@
+body {
+  margin: 0;
+  height: 200vh;
+}
+
+#hero {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#bgVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#next {
+  height: 100vh;
+  background: black;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ảnh dài */
+#image-section {
+  width: 100%;
+  background: white;
+}
+
+#image-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.frame .img-2 {
+  position: absolute;
+  top: 1206px;
+  left: 750px;
+  width: 500px;
+  height: 500px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+#reveal-section {
+  height: 300vh; /* tạo khoảng scroll */
+  background: black;
+}
+
+.image-container {
+  position: sticky;
+  top: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  overflow: hidden;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#reveal-image {
+
+  width: 100%;
+
+  clip-path: inset(100% 0 0 0);
+
+}
